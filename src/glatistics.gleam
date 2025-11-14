@@ -50,6 +50,7 @@ fn get_scheduler_wall_time_stats(in: SchedulerWallTime) -> decode.Dynamic
 
 /// Returns a list of tuples: #(scheduler_id, active_time, total time).
 /// Refer to the documentation for [erlang statistics](https://www.erlang.org/doc/apps/erts/erlang.html#statistics/1)
+/// Make sure enable_scheduler_wall_time has been called first, or this will panic.
 pub fn scheduler_wall_time() {
   let decoder = {
     let tuple_decoder = {

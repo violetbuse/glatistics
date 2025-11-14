@@ -1,5 +1,4 @@
 import glatistics
-import gleam/list
 import gleeunit
 
 pub fn main() -> Nil {

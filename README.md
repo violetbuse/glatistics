@@ -10,7 +10,8 @@ gleam add glatistics@1
 import glatistics
 
 pub fn main() -> Nil {
-  // TODO: An example of the project in use
+  // Total amount of memory used.
+  let bytes = glatistics.memory(glatistics.Total)
 }
 ```
 
